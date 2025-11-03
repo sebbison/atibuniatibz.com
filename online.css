@@ -1,0 +1,174 @@
+
+div.wel h1{
+   color: rgb(0, 195, 255);
+   font-family: 'Times New Roman', Times, serif;
+   font-style: italic;
+   text-align: center;
+   z-index: 1;
+   overflow: hidden;
+
+}
+
+div.wel h1 span{
+    color: red;
+}
+div.wel p{
+    font-size: 30px;
+    color: blue;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: center;
+    max-height: 2px;
+    
+}
+div.watch{
+    margin-left: 10px;
+    border: 1rem;
+    background-image: url(vedio/watch.gif);
+    border: solid darkblue 3px;
+    box-sizing: border-box;
+    width: 50%;
+    float: left;
+    margin-top: 20px;
+}
+
+div.watch h2{
+    font-size: 40px;
+    font-family: 'Times New Roman', Times, serif;
+    color: blue;
+    text-transform: uppercase;
+}
+div.watch img{
+    background-color: #ffff;
+    overflow: hidden;
+    border: 3rem;
+    margin-top: -20px;
+}
+div.watch p{
+    color: rgb(0, 255, 136);
+    font-size: 40px;
+    font-family: 'Times New Roman', Times, serif;
+    margin-top: -40px;
+}
+div.watch button{
+    border-radius: 2rem;
+    color: blue;
+    background-color: black;
+    cursor: pointer;
+    font-size: 2rem;
+}
+div.shoes{
+    margin-left: 710px;
+    border: 1rem;
+    margin-top: -500px;
+    background-image: url(vedio/shoes.gif);
+    border: solid darkblue 3px;
+    box-sizing: border-box;
+    width: 45%;
+    float: left;
+}
+
+div.shoes h2{
+    font-size: 40px;
+    font-family: 'Times New Roman', Times, serif;
+    color: rgb(250, 5, 5);
+    text-transform: uppercase;
+}
+div.shoes img{
+    background-color: #ffff;
+    overflow: hidden;
+    border: 3rem;
+    margin-top: -20px;
+    margin-left: 150px;
+}
+div.shoes p{
+    color: rgb(255, 0, 140);
+    font-size: 40px;
+    font-family: 'Times New Roman', Times, serif;
+    max-height: 1px;
+    
+}
+div.shoes button{
+    border-radius: 2rem;
+    color: blue;
+    background-color: black;
+    cursor: pointer;
+    font-size: 2rem;
+}
+div.bag{
+    margin-left: 10px;
+    border: 1rem;
+    margin-top: 50px;
+    background-image: url(vedio/bags.gif);
+    border: solid darkblue 3px;
+    box-sizing: border-box;
+    width: 50%;
+    float: left;
+}
+
+div.bag h2{
+    font-size: 40px;
+    font-family: 'Times New Roman', Times, serif;
+    color: rgb(47, 0, 255);
+    text-transform: uppercase;
+}
+div.bag img{
+    background-color: #ffff;
+    overflow: hidden;
+    border: 3rem;
+    margin-top: -20px;
+}
+div.bag p{
+    color: rgb(0, 255, 136);
+    font-size: 40px;
+    font-family: 'Times New Roman', Times, serif;
+    margin-top: -40px;
+}
+div.bag button{
+    border-radius: 2rem;
+    color: blue;
+    background-color: black;
+    cursor: pointer;
+    font-size: 2rem;
+}
+div.car{
+    margin-left: 800px;
+    border: 1rem;
+     margin-top: 100px;
+     background-image: url(vedio/car.gif);
+}
+
+div.car h2{
+    font-size: 40px;
+    font-family: 'Times New Roman', Times, serif;
+    color: rgb(0, 0, 14);
+    text-transform: uppercase;
+}
+div.car img{
+    background-color: #ffff;
+    overflow: hidden;
+    border: 3rem;
+    margin-top: -20px;
+}
+div.car p{
+    color: rgb(0, 255, 136);
+    font-size: 40px;
+    font-family: 'Times New Roman', Times, serif;
+    margin-top: -40px;
+}
+div.car button{
+    border-radius: 2rem;
+    color: blue;
+    background-color: black;
+    cursor: pointer;
+    font-size: 2rem;
+}
+.divider{
+width: 1340px;
+height: 10px;
+background-color: blue;
+display: inline-block;
+margin-top: 10px;
+border-radius: 50%;
+text-align: center;
+box-shadow: 10px 10px 10px rgb(0, 255, 21);
+}

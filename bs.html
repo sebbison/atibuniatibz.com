@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/jpeg" href="image/2.png">
+    <title>register</title>
+    <link rel="stylesheet" href="bs.css">
+</head>
+<body>
+    <h1>REGISTRATION FORM</h1>
+     <img src="vedio/NvM.gif">
+    <form class="form">
+        <h3>Signup form</h3>
+        <fieldset>
+            <legend>Personal Information</legend>
+        <div>
+        <label for="Name">Name</label>
+        <input type="Name" name="Name" id="Name">
+        </div>
+        <div>
+        <label for="Birthday">Birthday</label>
+        <input type="date" name="Birthday" id="Birthday">
+        </div>
+        </fieldset>
+        <fieldset>
+            <legend>Credentials</legend>
+        <div>
+        <label for="Email">Email</label>
+        <input type="Email" name="Email" id="Email">
+        </div>
+        <div>
+        <label for="password">password</label>
+        <input type="password" name="password" id="password">
+        </div>
+        </fieldset>
+        <fieldset>
+            <legend>Terms & Conditions</legend>
+        <div>
+            <p>Do you what to receive updates by Email?</p>
+            <input type="radio" id="updates-Yes" name="updates" value="Yes">
+              <label for="updates-Yes">Yes</label>
+             <input type="radio" id="updates-No" name="updates" value="No">
+               <label for="updates-No">No</label>
+        </div>
+        <div>
+            <input type="checkbox" id="accept-terms" name="accept-terms" value="accept">
+            <label for="accept-terms">I accept your terms & conditions</label>
+        </div>
+        </fieldset>
+    </form>
+     <div class="container">
+        <button type="submit" class="btn" onclick="openpopup()">submit</button>
+        <div class="popup" id="popup">
+            <img src="image/2.jpeg">
+            <h2>Thank you !</h2>
+            <p>Your form has been successfully submitted. Thank you</p>
+            <button type="button" onclick="closepopup()">OK</button>
+
+        </div>
+    </div>
+    <script>
+        let popup = document.getElementById("popup");
+        function openpopup() {
+            popup.classList.add("openpopup");
+        }
+        function closepopup() {
+            popup.classList.remove("openpopup");
+        }
+    </script>
+   
+</body>
+</html>

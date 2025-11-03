@@ -1,0 +1,257 @@
+.icon{
+background-color: blue;
+font-size: 30px;
+}
+body{
+    background: rgb(180, 157, 157);
+}
+
+.hero{
+width: 100%;
+height: 50%;
+background-image: rgb(15, 15, 27) ;
+position: relative;
+padding: 40px, 5%;
+display: flex;
+align-items: center;
+justify-content: center;
+background-image: url(vedio/445q.gif);
+
+}
+nav{ 
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    padding: 20px, 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+nav .logo{
+width: 80px;
+}
+nav ul li{
+    list-style: none;
+    display: inline-block;
+    margin-left: 40px;
+}
+nav ul li a{
+    text-decoration: none;
+    color: #fd0404;
+    font-size: 17px;
+    font-weight: bolder;
+
+}
+.contet{
+text-align: center;
+
+}
+.contet h1{
+    font-size: 150px;
+    color: blue;
+    font-weight: 500;
+    transition: 0.5sec;
+    text-align: center;
+
+}
+.contet h1:hover{
+-webkit-text-stroke: 2px, blue;
+color: transparent;
+
+}
+.contet a{
+    text-decoration: none;
+    display: inline-block;
+    color: blue;
+    font-size: 20px;
+    border: 2px solid blue;
+    padding: 14px,70px;
+    border-radius: 30px;
+    margin-top: 80px;
+
+}
+
+@media (min-aspect-ratio: 16/9){
+.video{
+    height: auto;
+    width: 100%;
+}
+}
+@media (max-aspect-ratio: 16/9){
+.video{
+    height: 100%;
+    width: auto;
+}
+}
+
+
+body{
+    line-height: 1.5;
+    font-family: poppins, sans-serif;
+}
+*{
+    
+    margin: 0;
+    box-sizing: border-box;
+}
+.container{
+    max-width: 1180px;
+    margin: auto;
+    
+}
+.row{
+    display: flex;
+    flex-wrap: wrap;
+}
+ul{
+    list-style: none;
+}
+footer{
+background-color: #242424;
+padding: 70px, 0;
+border: 4px solid #e91e63;
+cursor: pointer;
+
+}
+.footer-col{
+    width: 25%;
+    padding: 0, 25px;
+    
+
+}
+.footer-col h3{
+    font-size: 18px;
+    color: #ffff;
+    text-transform: capitalize;
+    margin-bottom: 30px;
+    font-weight: 500;
+    position: relative;
+
+}
+.footer-col h3::before{
+    content:'';
+    position: absolute;
+    left: 0;
+    bottom: -10px;
+    background-color: #e91e63;
+    height: 2px;
+    box-sizing: border-box;
+    width: 50px;
+
+}
+.footer-col ul li:not(:last-child){
+margin-bottom: 10px;
+}
+.footer-col ul li a{
+    font-size: 16px;
+    text-transform: capitalize;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 300;
+    color: #bbbbbb;
+    display: block;
+    transition: all 0.3s ease;
+}
+.footer-col ul li a:hover{
+    color: #ffffff;
+    padding-left: 10px;
+
+}
+.footer-col .img{
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    background-color: rgba(255,255,255,0.2);
+    margin:0, 10px, 10px,0;
+    text-align: center;
+    line-height: 30px;
+
+    color: #ffffff;
+    transition: all 0.3s;
+
+
+}
+.footer-col .img a:hover{
+    color: #24262b;
+    background-color: #ffffff;
+
+}
+@media(max-width:767px){
+.footer-col{
+    width: 50%;
+    margin-bottom: 30px;
+}
+}
+@media(mim-width:574px){
+.footer-col{
+    width: 100%;
+    margin-bottom: 30px;
+}
+}
+img{
+    border-radius: 100px;
+    display: inline-bloc;
+    block-size: 35px;
+    
+}
+.gif{
+    justify-content: space-between;
+   
+    padding: 10px 0;
+    display: inline-block;
+    width: -1200px;
+    margin-right: -400px;
+    box-sizing: border-box;
+    margin-left: 0px;
+    display:inline-block;
+    height: -200px;
+}
+header{
+    display: flex;
+    height: 20px;
+    width: 30px;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+
+}
+header .search-box{
+    flex: 1;
+    position: absolute;
+
+}
+#chk1{
+    display: none;
+}
+i{
+    color: black;
+    cursor: pointer;
+    font-size: 30px;
+}
+.search-box input{
+    width: 40%;
+    height: 43px;
+    border: none;
+    outline: none;
+    background: white;
+    border-radius: 30px;
+    color: black;
+    font-size: 20px;
+    text-align: center;
+    margin-left: 400px;
+   
+}
+.search-box button{
+    cursor: pointer;
+    width: 40px;
+    height: 40px;
+    border-radius: 30px;
+    border: none;
+    position: absolute;
+    top: 5px;
+    left: 890px;
+    transform: scale(0.9);
+    background: green;
+
+}
